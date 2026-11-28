@@ -1,0 +1,34 @@
+# Environments and secrets
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+.venv/
+ENV/
+
+# Logs
+logs/
+*.log
+
+# Testing & Coverage
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Data artifacts (optional, raw/processed)
+# data/raw/*.json
+# data/processed/*.csv
+
+# IDE & Editor
+.vscode/
+.idea/
+*.swp
+*.swo
